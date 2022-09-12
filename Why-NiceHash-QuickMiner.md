@@ -25,7 +25,7 @@ Now you know the difference between NiceHash Miner and NiceHash QuickMiner. At t
 * Advanced [security mechanisms](https://github.com/nicehash/NiceHashQuickMiner/wiki/Security-Mechanisms).
 
 # Drawbacks. Why it is better to use NiceHash Miner or NiceHash OS?
-- NiceHash QuickMiner mines **only** daggerhashimoto (ethereum). There is no algorithm switching so there is no chance for extra above-ethereum payrate that may come occasionally. The amount being lost depends on your GPU Model, but currently, it may be only up to several percentage.
+- NiceHash QuickMiner mines daggerhashimoto (ethereum), ETChash (Ethereum Classic), KawPow (Ravencoin), and Autolykos (Ergo). There is no auto algorithm switching so users must manually switch the algorithm. 
 
 # Extra libraries & modules used
 * C++ program Excavator entirely made by NiceHash: https://github.com/nicehash/excavator
