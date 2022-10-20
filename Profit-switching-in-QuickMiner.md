@@ -7,7 +7,7 @@ Follow these steps to enable profit switching:
 3. Select desired algorithms you want to switch between (enable only one if you want to mine one algorithm only)
 4. Click DONE under the algorithms (if you fail to click DONE, profit switching will not be enabled!)
 
-<img src="https://static.nicehash.com/marketing%2FprofitSwitchingQM.png" width="30%">
+<img src="https://static.nicehash.com/marketing%2FprofitSwitchingQM.png" width="40%">
 
 ## How does profit switching work?
 
