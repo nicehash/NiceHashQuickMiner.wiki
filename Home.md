@@ -17,7 +17,7 @@ This wiki contains all the information you need and you might need in the future
 * Fast start your mining Rig with QuickMiner - less than 1 hour to fully reliable optimized mining with [detailed step by step guide](https://github.com/nicehash/NiceHashQuickMiner/wiki/Mining-Rig-with-QuickMiner-in-one-hour).
 * Do you have Linux and you want to use QuickMiner? It is possible by making ["Virtual Miner"](https://github.com/nicehash/NiceHashQuickMiner/wiki/Virtual-Mining#linux--quickminer).
 * Improve stability of your mining rig [applying MSI](https://github.com/nicehash/NiceHashQuickMiner/wiki/MSI---Improve-stability-of-your-PC-Rig).
-* **NEW!!!** Profit switching between supported algorithms. Read how to enable profit switching [here.](https://github.com/nicehash/NiceHashQuickMiner/wiki/Profit-switching-in-QuickMiner).
+* **NEW!!!** Profit switching between supported algorithms. Read how to enable profit switching [here.](https://github.com/nicehash/NiceHashQuickMiner/wiki/Profit-switching-in-QuickMiner)
 
 When you want to know more, I suggest spending 10 minutes to read [something more about mining](https://github.com/nicehash/NiceHashQuickMiner/wiki/Hashing-speed,-accepted-rejected-speed-and-shares).
 
