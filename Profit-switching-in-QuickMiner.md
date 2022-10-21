@@ -1,5 +1,7 @@
 Since QuickMiner version v0.6.1.0 onward, you can enable profit switching from the NiceHash QuickMiner tray menu.
 
+**Profit switching is disabled by default. You must enable it manually by following this guide.**
+
 Follow these steps to enable profit switching:
 
 1. Right-click on the QuickMiner icon in the Windows tray menu
